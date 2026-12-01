@@ -17,7 +17,7 @@ ENTRY = (
     "base is 250g flour kneaded with 200g Greek yoghurt, so the "
     "crust stays chewy inside and crisp at the edge. Top it with "
     "200g sliced chicken breast, 120g mozzarella, 80g tomato sauce, "
-    "red onion and oregano, then bake at 220C for 12 minutes in a "
+    "red onion and oregano, then bake at 220°C for 12 minutes in a "
     "home oven. The chicken carries the protein, the yoghurt dough "
     "carries the tang, and the cheese still pulls in strings. Chilli "
     "honey on top is optional and worth it. Everything comes from "
